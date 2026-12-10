@@ -61,12 +61,12 @@ The design should use a clear grid, functional hierarchy, restrained typography,
 
 Choose two applications that help the visitor make a voluntary, informed decision. Record their real implementation and mechanism rather than a principle name alone.
 
-The following are still pending review. Do not count required size selection or validation by itself as a persuasion principle.
+Learner-chosen applications. Do not count required size selection or validation by itself as a persuasion principle.
 
-| Principle      | Actual copy or interaction | Visitor benefit / factual support |
-| -------------- | -------------------------- | --------------------------------- |
-| Not chosen yet | Not recorded yet           | Not recorded yet                  |
-| Not chosen yet | Not recorded yet           | Not recorded yet                  |
+| Principle   | Actual copy or interaction                                                                                           | Visitor benefit / factual support                                                                                                                                        |
+| ----------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Reciprocity | "Care tip" in the product facts: "Keep whites white: wash cold with similar colors and skip high heat in the dryer." | Free, practical advice that is useful whether or not the visitor adds the shirt. It is general laundry guidance, not a claim about this shirt's fabric.                  |
+| Liking      | Product copy: "We won't call it eco-friendly or perfect. We'll tell you what it is, clearly."                        | The primary shopper distrusts vague sustainability claims. Stating what EVERTHREAD will not claim matches their values and builds trust they can check against the page. |
 
 Do not invent social proof, scarcity, authority, or product facts.
 
